@@ -20,16 +20,22 @@ A self-created, harmless Windows executable was analyzed to understand its inter
 ## Project Structure
 ```text
 Ghidra-Digital-Forensics-Lab/
+│
+├── README.md
+│
 ├── Documentation/
 │   └── Investigation_Report.md
+│
 ├── Evidence/
 │   └── Screenshots/
-│       ├── 03-defined-strings.png
-│       ├── 04-check-password-decompiler.png
-│       ├── 05-calculate-score-decompiler.png
-│       └── 06-main-decompiler.png
-├── Sample_Program.c
-└── Sample_Program.exe
+│       ├── defined-strings.png
+│       ├── check-password-decompiler.png
+│       ├── calculate-score-decompiler.png
+│       └── main-decompiler.png
+│
+└── Sample_Files/
+    ├── Sample_Program.c
+    └── Sample_Program.exe
 ```
 
 ## How to Run the Sample
