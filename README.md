@@ -33,10 +33,12 @@ Ghidra-Digital-Forensics-Lab/
 │       ├── calculate-score-decompiler.png
 │       └── main-decompiler.png
 │
-└── Sample_Files/
-    ├── Sample_Program.c
-    └── Sample_Program.exe
-```
+├── Sample_Files/
+│   ├── Sample_Program.c
+│   └── Sample_Program.exe
+└── Presentation/
+    └── Ghidra_Digital_Forensics_Lab_Presentation.pptx
+    ```
 
 ## How to Run the Sample
 
