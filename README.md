@@ -1,2 +1,65 @@
-# Ghidra-Digital-Forensics-Lab
-A practical digital forensics lab using Ghidra
+# Ghidra Digital Forensics Lab
+
+## Project Overview
+This project demonstrates a basic digital forensics and reverse engineering investigation using Ghidra.
+
+A self-created, harmless Windows executable was analyzed to understand its internal structure, strings, functions, and program logic.
+
+## Objectives
+- Analyze a Windows executable using Ghidra.
+- Identify important program strings.
+- Examine functions using the Decompiler.
+- Document digital evidence and findings.
+
+## Tools Used
+- Windows 11
+- Ghidra 12.2
+- GCC 16.2.0 (MSYS2 UCRT64)
+- Visual Studio Code
+
+## Project Structure
+```text
+Ghidra-Digital-Forensics-Lab/
+├── Documentation/
+│   └── Investigation_Report.md
+├── Evidence/
+│   └── Screenshots/
+│       ├── 03-defined-strings.png
+│       ├── 04-check-password-decompiler.png
+│       ├── 05-calculate-score-decompiler.png
+│       └── 06-main-decompiler.png
+├── Sample_Program.c
+└── Sample_Program.exe
+```
+
+## How to Run the Sample
+
+1. Download `Sample_Program.exe`.
+2. Run it on a Windows system.
+
+Alternatively, compile the source code using GCC:
+
+```bash
+gcc -O0 -g0 -o Sample_Program.exe Sample_Program.c
+```
+
+Then run:
+
+```bash
+./Sample_Program.exe
+```
+
+## Expected Output
+
+```text
+Digital Forensics Lab
+Sample Program Started
+Access Granted
+Calculation Result: 30
+```
+
+## Important Note
+The executable is a self-created educational sample. It is not real malware and is intended only for learning basic reverse engineering techniques.
+
+## Author
+Digital Forensics Lab Project
