@@ -20,25 +20,25 @@ A self-created, harmless Windows executable was analyzed to understand its inter
 ## Project Structure
 ```text
 Ghidra-Digital-Forensics-Lab/
-│
 ├── README.md
-│
 ├── Documentation/
 │   └── Investigation_Report.md
-│
 ├── Evidence/
 │   └── Screenshots/
 │       ├── defined-strings.png
 │       ├── check-password-decompiler.png
 │       ├── calculate-score-decompiler.png
 │       └── main-decompiler.png
-│
 ├── Sample_Files/
 │   ├── Sample_Program.c
 │   └── Sample_Program.exe
 └── Presentation/
     └── Ghidra_Digital_Forensics_Lab_Presentation.pptx
-    ```
+```
+
+## Presentation
+
+[View the PowerPoint Presentation](Presentation/Ghidra_Digital_Forensics_Lab_Presentation.pptx)
 
 ## How to Run the Sample
 
